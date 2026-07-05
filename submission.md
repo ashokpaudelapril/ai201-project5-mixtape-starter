@@ -136,4 +136,17 @@ Added `tests/test_feed.py`, which covers `feed_service.get_friends_listening_now
 
 ## Git Log Screenshot
 
-_(to be added in Milestone 4 — after commits are finalized)_
+`git log --oneline` on `bugfix/mixtape` shows one commit per bug fix (`fix:`), plus separate `test:` and `docs:` commits for the regression test and this write-up:
+
+```
+dca316b (HEAD -> bugfix/mixtape, origin/bugfix/mixtape) docs: add submission write-up (codebase map, AI usage, RCA entries)
+2121ca1 test: add regression test for friends-listening-now recency bug
+40a48b1 fix: tighten friends-listening-now threshold from 24h to 30m
+69a4228 fix: notify song sharer when a friend rates their song
+62d1028 fix: return all songs in a playlist instead of dropping the last one
+db1bd79 fix: streak incorrectly reset instead of incrementing on Sundays
+2dfdeaa (origin/main, origin/HEAD, main) Add .gitignore file and update README with setup instructions
+7b64551 initial commit
+```
+
+Screenshot submitted separately through the Course Portal per the submission instructions.
